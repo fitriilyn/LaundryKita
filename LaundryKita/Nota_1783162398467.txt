@@ -1,0 +1,9 @@
+========================================
+ LAUNDRY KITA 
+========================================
+ID Transaksi : 1783162398467
+Nama Pelanggan : Siti
+Paket Laundry : Cuci Boneka (15rb/item)
+Total Bayar : Rp 30000
+========================================
+ Terima Kasih Banyak! 

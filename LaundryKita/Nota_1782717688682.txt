@@ -1,0 +1,9 @@
+========================================
+ LAUNDRY KITA 
+========================================
+ID Transaksi : 1782717688682
+Nama Pelanggan : Risma
+Paket Laundry : Cuci Selimut (35rb/item)
+Total Bayar : Rp 175000
+========================================
+ Terima Kasih Banyak! 

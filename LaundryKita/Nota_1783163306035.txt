@@ -1,0 +1,9 @@
+========================================
+ LAUNDRY KITA 
+========================================
+ID Transaksi : 1783163306035
+Nama Pelanggan : Salsa
+Paket Laundry : Cuci Sepatu (25rb/item)
+Total Bayar : Rp 50000
+========================================
+ Terima Kasih Banyak! 

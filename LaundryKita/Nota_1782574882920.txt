@@ -1,0 +1,9 @@
+========================================
+ LAUNDRY KITA 
+========================================
+ID Transaksi : 1782574882920
+Nama Pelanggan : Valen Rafael
+Paket Laundry : Cuci Sepatu (25rb/item)
+Total Bayar : Rp 125000
+========================================
+ Terima Kasih Banyak! 

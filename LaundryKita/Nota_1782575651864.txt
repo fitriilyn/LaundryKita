@@ -1,0 +1,9 @@
+========================================
+ LAUNDRY KITA 
+========================================
+ID Transaksi : 1782575651864
+Nama Pelanggan : Sastra
+Paket Laundry : Cuci Boneka (15rb/item)
+Total Bayar : Rp 45000
+========================================
+ Terima Kasih Banyak! 

@@ -1,0 +1,9 @@
+========================================
+ LAUNDRY KITA 
+========================================
+ID Transaksi : 1783162635986
+Nama Pelanggan : Purwa
+Paket Laundry : Cuci Setrika (10rb/kg)
+Total Bayar : Rp 20000
+========================================
+ Terima Kasih Banyak! 
